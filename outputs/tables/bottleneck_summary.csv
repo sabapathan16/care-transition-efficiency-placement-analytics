@@ -1,0 +1,10 @@
+Indicator,Value
+Average CBP Custody,171.49
+Average CBP Transfers,128.67
+Average CBP Transfer Gap,42.83
+Average HHS Care Load,6061.28
+Average HHS Discharges,173.41
+Average HHS Discharge Gap,5887.87
+90th Percentile HHS Care Load,9762.0
+Number of High Care Load Observations,73.0
+Number of High Backlog Increase Observations,70.0
